@@ -89,7 +89,6 @@ No. It lowers your trading fee by 10%.
 
 - [Fomo Referral Code THESES: 10% Off Trading](https://gamma.app/docs/Fomo-Referral-Code-THESES-10-Off-Trading-ma48bxnv0qtr08n): a short guide on Gamma.
 - [Fomo app referral code: where to enter it](https://fomoreferralcodes.github.io/), with a calculator for what THESES saves at your trade size.
-- [Fomo referral code guide on FomoTraders](https://fomotraders.app/fomo-referral-code/), with the fees on $1,000 and $5,000 trades.
 
 ---
 
