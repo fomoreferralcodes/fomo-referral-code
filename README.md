@@ -197,6 +197,11 @@ The owner of the code, me. Fomo pays referrers a share of the fees you pay, out 
 
 - [Fomo Referral Code THESES (December 2026): Where to Enter It](https://fomoreferralcodes.github.io/fomo-referral-code-2026/) (GitHub Pages)
 - [Fomo Discount Code December 2026: THESES, 10% Off Fees](https://fomoreferralcodes.github.io/fomo-discount-code/) (GitHub Pages)
+- [Fomo Referral Code: fixes when it isn't working](https://gamma.app/docs/Fomo-Referral-Code-prliaed0ap7om3g) (Gamma)
+- [Fomo App Referral Code: iPhone, Android and web](https://gamma.app/docs/Fomo-App-Referral-Code-r77sobjhwz21ulv) (Gamma)
+- [Fomo Referral Code THESES: how referral codes work](https://gamma.app/docs/Fomo-Referral-Code-THESES-ypej7fl6rfkoyvh) (Gamma)
+- [Fomo App Referral Code THESES for new users](https://gamma.app/docs/Fomo-App-Referral-Code-THESES-puajd06ywxqc6q2) (Gamma)
+- [Fomo App Referral Code December 2026](https://gamma.app/docs/Fomo-App-Referral-Code-December-2026-yq1qrfeuyqb426d) (Gamma)
 - [Fomo Referral Code THESES (2027): 10% Off Trading Fees](https://huggingface.co/datasets/Fomoreferralcodes/fomo-referral-code-2027) (Hugging Face)
 - [Fomo App Referral Code](https://gamma.app/docs/Fomo-App-Referral-Code-tnvlzf4welu84up) (Gamma)
 - [Fomo Referral Code December 2026](https://gamma.app/docs/Fomo-Referral-Code-December-2026-f8xywkj7pl5n7ly) (Gamma)
